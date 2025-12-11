@@ -1,0 +1,149 @@
+/* Page layout */
+.page {
+  background: #f3f6fa;
+  min-height: 100vh;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  width: 700px;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0px 6px 24px rgba(0,0,0,0.1);
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.form {
+  margin-bottom: 20px;
+}
+
+.input-block {
+  margin-bottom: 18px;
+}
+
+.label {
+  font-weight: bold;
+}
+
+.file-input {
+  margin-top: 6px;
+}
+
+.file-name {
+  font-size: 13px;
+  color: gray;
+}
+
+.textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid #d0d7e0;
+  resize: vertical;
+}
+
+/* Button */
+.btn {
+  background: #2563eb;
+  color: white;
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Result Section */
+.result-section {
+  margin-top: 20px;
+}
+
+/* Sections */
+.section-title {
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* Progress Bar */
+.progress-box {
+  margin: 10px 0;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 18px;
+  background: #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  transition: width 0.6s ease;
+}
+
+.progress-text {
+  text-align: right;
+  font-size: 14px;
+  margin-top: 4px;
+  color: #2563eb;
+}
+
+/* Chips */
+.chip-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.chip-match {
+  background: #e0f2fe;
+  color: #0284c7;
+}
+
+.chip-miss {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* AI Output */
+.analysis-box {
+  background: #f8fafc;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  white-space: pre-wrap;
+}
